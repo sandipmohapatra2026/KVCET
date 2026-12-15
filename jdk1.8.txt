@@ -2091,6 +2091,7 @@ ts.add(30);
 ts.add(20);
 ts.add(40);
 ts.add(10);
+System.out.println("The of the elements is "+ts.size());
 ts.addFirst(70);
 ts.addLast(80);
 System.out.println(ts);
@@ -2107,6 +2108,8 @@ ts.remove(2);
 System.out.println(ts);
 ts.add(4,100);
 ts.add(5,90);
+System.out.println(ts);
+ts.clear();
 System.out.println(ts);
 }}
 -----------------------------------------------------------------------------
