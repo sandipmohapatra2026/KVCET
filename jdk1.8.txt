@@ -1,6 +1,8 @@
 Java 
 (9-10),Tea(10-10.15),(10.15-12.30),Lunch(12.30-1.15),(1.15-3.30)
---------------------------
+
+https://github.com/sandipmohapatra2026/KVCET
+--------------------------------------------------------------------
 1)Java is Object Oriented programming Language.
 2)Java is simpler then c and c++ as we don't have pointer concept, Multiple Inheritance, operator overloading.
 3)Java supports multi-threading or multi-tasking.
@@ -2075,7 +2077,39 @@ for(Object obj:st)
 	System.out.println(obj);
 }
 }
------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------
+package org.kvcet;
+import java.util.*;
+public class TreeSetexample 
+{
+public static void main(String[] args) 
+{
+LinkedList<Integer>ts=new LinkedList<Integer>();
+ts.add(60);
+ts.add(50);
+ts.add(30);
+ts.add(20);
+ts.add(40);
+ts.add(10);
+ts.addFirst(70);
+ts.addLast(80);
+System.out.println(ts);
+ts.removeFirst();
+ts.removeLast();
+System.out.println(ts.contains(10));
+System.out.println(ts.contains(100));
+Collections.sort(ts);
+System.out.println(ts);
+System.out.println(ts.getFirst());
+System.out.println(ts.getLast());
+System.out.println("index of --->"+ts.indexOf(30));
+ts.remove(2);
+System.out.println(ts);
+ts.add(4,100);
+ts.add(5,90);
+System.out.println(ts);
+}}
+-----------------------------------------------------------------------------
 example-44
 ---------------------
 package monday;
