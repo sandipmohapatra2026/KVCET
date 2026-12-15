@@ -1,12 +1,13 @@
 Java 
+(9-10),Tea(10-10.15),(10.15-12.30),Lunch(12.30-1.15),(1.15-3.30)
 --------------------------
 1)Java is Object Oriented programming Language.
-2)Java is simpler then c and c++ as we don't have pointer concept,Multiple Inheritance,operator overloading.
+2)Java is simpler then c and c++ as we don't have pointer concept, Multiple Inheritance, operator overloading.
 3)Java supports multi-threading or multi-tasking.
-4)We can develop web-application,network application,standalone application and also mobile application.
+4)We can develop web-application, network application,standalone application and also mobile application.
 5)In java we interface which support the concept of multiple inheritance.
-6)In java we have constructor but no destructor.There is automatic garbage clearance.
-7)java is secured language.we have 4 access specifier private,public,protected,default.
+6)In java we have constructor but no destructor. There is automatic garbage clearance.
+7)java is secured language. we have 4 access specifier private, public, protected, default.
 
 ------------------------------------------
 Data types
@@ -118,8 +119,9 @@ public static void main(String[] args) {
 ----------------------------------------------------------------------------------
 Question-1
 wap to enter a student data and display it.
-rollno,name,physics,chem,maths marks.
--------------------------------------------------------------------------
+rollno, name, physics, chem, maths marks.
+find the sum and average of the marks.
+----------------------------------------------------------------------------------
 Program-4
 ---------------------
 package monday;
@@ -156,11 +158,35 @@ public static void main(String[] args) {
 }
 }
 
---------------------------------------------
-What is OOPs concept in java
-
-Naveen Kumar---Super Champ
 ----------------------------------------------------------------------------------------------------
+//enter 5 nos and find the number is present or not
+package org.kvcet;
+import java.util.*;
+public class First 
+{
+	public static void main(String[] args) 
+	{
+		int a[]=new int[5];
+		int f=0;
+		Scanner ob=new Scanner(System.in);
+		System.out.println("enter 5 nos");
+		for(int i=0;i<5;i++)
+			a[i]=ob.nextInt();
+		System.out.println(" enter the no to search");
+		int x=ob.nextInt();
+		for(int i=0;i<5;i++)
+		{
+			if(x==a[i])
+			{  
+				System.out.println("number found at "+a[i]+" Position");
+				f++;
+			}
+									}
+		if(f==0)
+					System.out.println("sorry number not found ");
+	}
+}
+------------------------------------------------------------------------------------------------------------------------
 Constructor
 -----------------------------
 A constructor is a method which has the same name as that of the class name.
