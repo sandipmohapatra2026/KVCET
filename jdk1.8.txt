@@ -4743,6 +4743,81 @@ public static void main(String[] args)throws Exception
 }
 
 ------------------------------------------------------
+
+//create table register (slno int,name varchar(30),address varchar(30),
+//problem varchar(30));
+package org.kvcet;
+import java.util.*;
+import java.sql.*;
+public class Doctor 
+{
+public static void main(String[] args) throws Exception
+{
+	Class.forName("com.mysql.cj.jdbc.Driver");
+	Connection con=DriverManager.getConnection
+			("jdbc:mysql://localhost:3306/doctor","root","1234");
+	Scanner ob=new Scanner(System.in);
+	System.out.println("enter slno,name,address,problem");
+	int slno=ob.nextInt();
+	String name=ob.next();
+	String address=ob.next();
+	String problem=ob.next();
+	PreparedStatement st=con.prepareStatement("insert into register values(?,?,?,?)");
+	st.setInt(1, slno);
+	st.setString(2, name);
+	st.setString(3, address);
+	st.setString(4, problem);
+	st.execute();
+	System.out.println("row inserted");
+}}
+---------------------------------------------------------------------------------
+//create table register (slno int,name varchar(30),address varchar(30),
+//problem varchar(30));
+package org.kvcet;
+import java.util.*;
+import java.sql.*;
+public class Doctor2 
+{
+public static void main(String[] args) throws Exception
+{
+	Class.forName("com.mysql.cj.jdbc.Driver");
+	Connection con=DriverManager.getConnection
+			("jdbc:mysql://localhost:3306/doctor","root","1234");
+	Scanner ob=new Scanner(System.in);
+	System.out.println("enter problem, slno");
+		String problem=ob.next();
+		int slno=ob.nextInt();
+	PreparedStatement st=con.prepareStatement
+			("update register set problem=? where slno=?");
+	st.setString(1, problem);
+	st.setInt(2, slno);
+	st.execute();
+	System.out.println("row updated");
+}}
+-----------------------------------------------------------------------
+//create table register (slno int,name varchar(30),address varchar(30),
+//problem varchar(30));
+package org.kvcet;
+import java.util.*;
+import java.sql.*;
+public class Doctor3 
+{
+public static void main(String[] args) throws Exception
+{
+	Class.forName("com.mysql.cj.jdbc.Driver");
+	Connection con=DriverManager.getConnection
+			("jdbc:mysql://localhost:3306/doctor","root","1234");
+	Scanner ob=new Scanner(System.in);
+	System.out.println("enter  slno to delete");
+		int slno=ob.nextInt();
+	PreparedStatement st=con.prepareStatement
+			("delete from register where slno=?");
+	st.setInt(1,slno);
+	st.execute();
+	System.out.println("row deleted");
+}}
+----------------------------------------------------------------------------------------
+------------------------------------------------------------
 *add MySql connector to the build path
 ----------------------------------------------------------
 Connecting the database using GUI (servlet/JSP)
